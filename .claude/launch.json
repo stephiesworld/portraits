@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "meanwhile",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "/Users/stephaniedelpaggio/meanwhile", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}
